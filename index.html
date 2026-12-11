@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Hemanth ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+  transition: background 1s ease-in-out;
+}
+
+/* DIFFERENT BACKGROUND THEMES */
+
+body.theme1 {
+  background: radial-gradient(circle at top, #850025, #28000d 65%, #100006);
+}
+
+body.theme2 {
+  background: radial-gradient(circle at top, #5e174f, #260b35 65%, #100019);
+}
+
+body.theme3 {
+  background: radial-gradient(circle at top, #a52a55, #4b102c 65%, #19000c);
+}
+
+body.theme4 {
+  background: radial-gradient(circle at top, #702b83, #281044 65%, #100018);
+}
+
+body.theme5 {
+  background: radial-gradient(circle at top, #b34b69, #521b39 65%, #1a0712);
+}
+
+body.theme6 {
+  background: radial-gradient(circle at top, #8b3c27, #40151b 65%, #120609);
+}
+
+body.theme7 {
+  background: radial-gradient(circle at top, #b04770, #4a1534 65%, #16000d);
+}
+
+body.theme8 {
+  background: radial-gradient(circle at top, #8c1745, #310b29 65%, #100006);
+}
+
+body.theme9 {
+  background: radial-gradient(circle at top, #c04467, #55142d 65%, #170009);
+}
+
+body.theme10 {
+  background: radial-gradient(circle at top, #4c195d, #21082f 65%, #0d0015);
+}
+
+body.theme11 {
+  background: radial-gradient(circle at top, #a90045, #42001e 65%, #100006);
+}
+
+/* SCREENS */
+
+.screen {
+  min-height: 100vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.screen.active {
+  display: flex;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* CARD */
+
+.card {
+  width: min(650px, 100%);
+  padding: 30px 20px;
+  background: #ffffff12;
+  border: 1px solid #ff9caf;
+  border-radius: 25px;
+  box-shadow: 0 0 35px #ff174455;
+  backdrop-filter: blur(8px);
+}
+
+h1 {
+  color: #ffb5c5;
+  font-size: clamp(34px, 7vw, 58px);
+  text-shadow: 0 0 20px #ff1744;
+}
+
+h2 {
+  color: #ffb5c5;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* BUTTONS */
+
+button {
+  background: linear-gradient(45deg, #b90036, #ff285b);
+  color: white;
+  border: 1px solid #ffb5c5;
+  border-radius: 35px;
+  padding: 14px 25px;
+  font-size: 16px;
+  margin: 10px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 20px #ff1744;
+}
+
+/* PASSWORD */
+
+input {
+  width: 85%;
+  padding: 14px;
+  border-radius: 25px;
+  border: 1px solid pink;
+  font-size: 17px;
+  text-align: center;
+  margin: 15px;
+}
+
+.big {
+  font-size: 75px;
+}
+
+/* PHOTOS */
+
+.photo,
+.gift-photo {
+  width: min(320px, 90%);
+  height: 350px;
+  object-fit: cover;
+  border: 4px solid #ffb5c5;
+  border-radius: 22px;
+  box-shadow: 0 0 30px #ff1744;
+  animation: photoGlow 3s infinite alternate;
+}
+
+@keyframes photoGlow {
+  to {
+    box-shadow: 0 0 40px #ff6485;
+  }
+}
+
+/* COUNTDOWN */
+
+#timer {
+  font-size: clamp(19px, 4vw, 30px);
+  color: #ffb5c5;
+  line-height: 2;
+}
+
+/* MUSIC */
+
+.music {
+  position: fixed;
+  top: 12px;
+  right: 10px;
+  z-index: 20;
+  padding: 12px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+/* GIFT BOXES */
+
+.gift {
+  font-size: 110px;
+  cursor: pointer;
+  display: inline-block;
+  animation: giftBounce 1.5s infinite;
+  transition: .4s;
+}
+
+.gift:hover {
+  transform: scale(1.2) rotate(8deg);
+  filter: drop-shadow(0 0 20px pink);
+}
+
+@keyframes giftBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* FALLING ROSES */
+
+.rose {
+  position: fixed;
+  top: -40px;
+  z-index: 10;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(700deg);
+    opacity: 0;
+  }
+}
+
+.footer {
+  color: #ffc0cd;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body class="theme1">
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="music" loop>
+  <source src="romantic.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()">
+  🎵 Play Music
+</button>
+
+<!-- SCREEN 1: PASSWORD -->
+
+<div class="screen active" id="s1">
+  <div class="card">
+
+    <div class="big">🔐❤️🌹</div>
+
+    <h1>Secret Surprise</h1>
+
+    <p>
+Someone special has created
+something beautiful for you.
+    </p>
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Enter Your Secret Password"
+    >
+
+    <br>
+
+    <button onclick="unlock()">
+      Unlock My Surprise ❤️
+    </button>
+
+    <p id="error"></p>
+
+  </div>
+</div>
+
+<!-- SCREEN 2: WELCOME -->
+
+<div class="screen" id="s2">
+  <div class="card">
+
+    <div class="big">🌹💕🌹</div>
+
+    <h1>Hey Hemanth!</h1>
+
+    <p>Are you ready for a beautiful surprise?</p>
+
+    <p>
+Someone who cares about you has
+something special to share...
+    </p>
+
+    <button onclick="next(3)">
+      Open My Surprise 💌
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 3: COUNTDOWN -->
+
+<div class="screen" id="s3">
+  <div class="card">
+
+    <div class="big">⏳❤️</div>
+
+    <h1>Birthday Countdown</h1>
+
+    <h2>12 December 2026</h2>
+
+    <div id="timer">Loading...</div>
+
+    <p>Your special day is worth celebrating! 🌹</p>
+
+    <button onclick="next(4)">
+      Open Your Gifts 🎁
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 4: GIFT 1 -->
+
+<div class="screen" id="s4">
+  <div class="card">
+
+    <h1>Your First Gift 🎁</h1>
+
+    <p>Something special is waiting for you!</p>
+
+    <div class="gift" id="giftBox1" onclick="openGift(1)">
+      🎁
+    </div>
+
+    <p>Tap the gift box to open ❤️</p>
+
+    <div id="gift1" style="display:none">
+
+      <h2>My Handsome Birthday Boy! 😘</h2>
+
+      <img
+        class="gift-photo"
+        src="photos/photo1.jpg"
+        alt="Hemanth Gift Photo"
+      >
+
+      <p>You are my favourite person! ❤️</p>
+
+      <button onclick="next(5)">
+        Open Second Gift ➜
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<!-- SCREEN 5: GIFT 2 -->
+
+<div class="screen" id="s5">
+  <div class="card">
+
+    <h1>Your Second Gift 🎁</h1>
+
+    <p>Another little surprise for you!</p>
+
+    <div class="gift" id="giftBox2" onclick="openGift(2)">
+      🎁
+    </div>
+
+    <p>Tap the gift box to open ❤️</p>
+
+    <div id="gift2" style="display:none">
+
+      <h2>Your Beautiful Smile 😊</h2>
+
+      <img
+        class="gift-photo"
+        src="photos/photo2.jpg"
+        alt="Hemanth Second Gift Photo"
+      >
+
+      <p>Your smile is my happiness! 💕</p>
+
+      <button onclick="next(6)">
+        Open Final Gift ➜
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<!-- SCREEN 6: GIFT 3 COUPLE PHOTO -->
+
+<div class="screen" id="s6">
+  <div class="card">
+
+    <h1>One Last Gift 🥹❤️</h1>
+
+    <p>This gift is more special than the others...</p>
+
+    <div class="gift" id="giftBox3" onclick="openGift(3)">
+      🎁
+    </div>
+
+    <p>Tap to discover our special memory! 💝</p>
+
+    <div id="gift3" style="display:none">
+
+      <h2>US FOREVER ❤️</h2>
+
+      <img
+        class="gift-photo"
+        src="photos/couple.jpg"
+        alt="Our Couple Photo"
+        onerror="this.style.display='none'; document.getElementById('coupleError').style.display='block';"
+      >
+
+      <p id="coupleError" style="display:none;color:pink;">
+        Couple photo not found!
+        Please check photos/couple.jpg
+      </p>
+
+      <p>
+You and Me...
+
+My favourite story.
+My favourite memory.
+My favourite person. ❤️
+
+Forever together! 🌹
+      </p>
+
+      <button onclick="next(7)">
+        Continue Our Memories 📸
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<!-- SCREEN 7: PHOTO 3 -->
+
+<div class="screen" id="s7">
+  <div class="card">
+
+    <h1>My Special Person 🌹</h1>
+
+    <img
+      class="photo"
+      src="photos/photo3.jpg"
+      alt="Hemanth Photo 3"
+    >
+
+    <h2>You Are Amazing! ❤️</h2>
+
+    <button onclick="next(8)">
+      Next Photo ➜
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 8: PHOTO 4 -->
+
+<div class="screen" id="s8">
+  <div class="card">
+
+    <h1>Forever Memories 💖</h1>
+
+    <img
+      class="photo"
+      src="photos/photo4.jpg"
+      alt="Hemanth Photo 4"
+    >
+
+    <h2>Stay Happy Forever! 🌸</h2>
+
+    <button onclick="next(9)">
+      Birthday Cake Surprise 🎂
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 9: CAKE CUTTING -->
+
+<div class="screen" id="s9">
+  <div class="card">
+
+    <div class="big" id="cake">🎂</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <h2>Dear Hemanth ❤️</h2>
+
+    <p>
+Close your eyes, make a wish
+and celebrate your beautiful day!
+    </p>
+
+    <button onclick="celebrate()">
+      Cut The Cake 🎉
+    </button>
+
+    <p id="cakeMessage"></p>
+
+    <button onclick="next(10)">
+      Read My Love Letter 💌
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 10: LOVE LETTER -->
+
+<div class="screen" id="s10">
+  <div class="card">
+
+    <div class="big">💌🌹</div>
+
+    <h1>Dear Hemanth</h1>
+
+    <p>
+You are one of the most beautiful
+parts of my life.
+
+Your smile makes my days brighter.
+I wish you endless happiness.
+
+May all your dreams come true.
+Keep smiling and stay happy forever.
+
+Once again, Happy Birthday My Love! ❤️
+    </p>
+
+    <h2>With Lots Of Love,</h2>
+
+    <h1>Hasii 💕</h1>
+
+    <button onclick="next(11)">
+      One Last Surprise 🥹
+    </button>
+
+  </div>
+</div>
+
+<!-- SCREEN 11: FINAL SURPRISE -->
+
+<div class="screen" id="s11">
+  <div class="card">
+
+    <div class="big">❤️🌹❤️</div>
+
+    <h1>I LOVE YOU!</h1>
+
+    <h2>HEMANTH ❤️</h2>
+
+    <p>
+You are my favourite person.
+I wish you a lifetime of happiness.
+    </p>
+
+    <h1>Forever Yours,</h1>
+
+    <h1>HASEENA 💖</h1>
+
+    <div class="big">🥹❤️🌹</div>
+
+    <button onclick="next(1)">
+      Watch Again ❤️
+    </button>
+
+  </div>
+</div>
+
+<script>
+
+// SECRET PASSWORD
+
+const correctPassword = "1712";
+
+function unlock() {
+
+  const entered =
+    document.getElementById("password").value;
+
+  if (entered.toLowerCase() === correctPassword) {
+
+    document.getElementById("error").innerText = "";
+
+    next(2);
+
+  } else {
+
+    document.getElementById("error").innerText =
+      "Oops! Wrong Password. Try Again ❤️";
+
+  }
+}
+
+// SCREEN NAVIGATION + BACKGROUND CHANGE
+
+function next(n) {
+
+  document.querySelectorAll(".screen").forEach(
+    screen => screen.classList.remove("active")
+  );
+
+  document.getElementById("s" + n).classList.add("active");
+
+  document.body.className = "theme" + n;
+
+  window.scrollTo(0, 0);
+
+}
+
+// GIFT OPENING
+
+function openGift(number) {
+
+  const gift = document.getElementById("gift" + number);
+
+  const box = document.getElementById("giftBox" + number);
+
+  if (gift.style.display === "block") {
+    return;
+  }
+
+  gift.style.display = "block";
+
+  if (box) {
+    box.style.display = "none";
+  }
+
+  for (let i = 0; i < 20; i++) {
+    setTimeout(createRose, i * 100);
+  }
+
+}
+
+// BACKGROUND MUSIC
+
+const music = document.getElementById("music");
+
+async function toggleMusic() {
+
+  const btn = document.getElementById("musicBtn");
+
+  if (music.paused) {
+
+    try {
+
+      await music.play();
+
+      btn.innerText = "⏸ Pause Music";
+
+    } catch (error) {
+
+      btn.innerText = "Music File Not Found 🎵";
+
+    }
+
+  } else {
+
+    music.pause();
+
+    btn.innerText = "🎵 Play Music";
+
+  }
+
+}
+
+// BIRTHDAY COUNTDOWN
+
+function countdown() {
+
+  const birthday =
+    new Date("2026-12-12T00:00:00");
+
+  const now = new Date();
+
+  const diff = birthday - now;
+
+  const timer =
+    document.getElementById("timer");
+
+  if (diff <= 0) {
+
+    timer.innerText =
+      "🎉 HAPPY BIRTHDAY HEMANTH! ❤️";
+
+    return;
+
+  }
+
+  const days =
+    Math.floor(diff / 86400000);
+
+  const hours =
+    Math.floor(diff % 86400000 / 3600000);
+
+  const minutes =
+    Math.floor(diff % 3600000 / 60000);
+
+  const seconds =
+    Math.floor(diff % 60000 / 1000);
+
+  timer.innerText =
+    days + " Days : " +
+    hours + " Hours : " +
+    minutes + " Minutes : " +
+    seconds + " Seconds";
+
+}
+
+countdown();
+
+setInterval(countdown, 1000);
+
+// CAKE CELEBRATION
+
+function celebrate() {
+
+  document.getElementById("cake").innerText =
+    "🎉🎂🥳❤️";
+
+  document.getElementById("cakeMessage").innerText =
+    "Happy Birthday My Dear Hemanth! ❤️";
+
+  for (let i = 0; i < 25; i++) {
+
+    setTimeout(createRose, i * 100);
+
+  }
+
+}
+
+// FALLING ROSES AND HEARTS
+
+function createRose() {
+
+  const rose = document.createElement("div");
+
+  rose.className = "rose";
+
+  rose.innerText =
+    ["🌹", "❤️", "💕", "🌸"][
+      Math.floor(Math.random() * 4)
+    ];
+
+  rose.style.left =
+    Math.random() * 100 + "vw";
+
+  rose.style.fontSize =
+    (20 + Math.random() * 25) + "px";
+
+  rose.style.animationDuration =
+    (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(rose);
+
+  setTimeout(() => rose.remove(), 9000);
+
+}
+
+setInterval(createRose, 600);
+
+</script>
+
+</body>
+</html>
+```
